@@ -49,7 +49,8 @@ std::uint64_t LtqBackend::module_base() const {
 bool LtqBackend::alive() const {
     HANDLE process = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, pid_);
     if (!process) {
-        return false;
+        // 受保护进程可能拒绝 OpenProcess；不要因此停止驱动读取。
+        return true;
     }
     DWORD exit_code = 0;
     const bool alive = GetExitCodeProcess(process, &exit_code) && exit_code == STILL_ACTIVE;
