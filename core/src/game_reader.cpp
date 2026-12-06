@@ -34,6 +34,17 @@ bool GameReader::read_bones(std::uint64_t bone_component, Actor& out) const {
         return false;
     }
 
+    constexpr std::size_t kReadBones = 11;
+    std::array<std::uint8_t, kReadBones * offsets::kBoneStride> raw{};
+    if (memory_.read(bone_array, raw.data(), raw.size())) {
+        out.bone_count = std::min(kReadBones, out.bones.size());
+        for (std::size_t i = 0; i < out.bone_count; ++i) {
+            std::memcpy(&out.bones[i], raw.data() + i * offsets::kBoneStride + offsets::kBoneTranslation,
+                        sizeof(Vec3));
+        }
+        return true;
+    }
+
     out.bone_count = out.bones.size();
     for (std::size_t i = 0; i < out.bones.size(); ++i) {
         const std::uint64_t address =
