@@ -82,6 +82,12 @@ C:\dev\bf6io-rebuild\build\inject\Release\bf6io_payload_tests.exe
 C:\dev\bf6io-rebuild\build\app\Release\bf6io_rebuild.exe --self-test
 ```
 
+如果默认变体被拦截，可显式指定另一份驱动：
+
+```powershell
+C:\dev\bf6io-rebuild\build\app\Release\bf6io_rebuild.exe --driver C:\dev\bf6io-rebuild\driver\variants\LtqDrv_01_4caa8cbf18f5.sys
+```
+
 它会读/写当前进程的已知缓冲区，验证 IOCTL 请求布局。若失败，先检查管理员权限、驱动签名/黑名单、`\\.\LtqDevice` 是否可打开。
 
 ## 驱动复用

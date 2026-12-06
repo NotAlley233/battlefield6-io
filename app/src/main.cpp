@@ -40,6 +40,23 @@ bool has_argument(const wchar_t* name) {
     return found;
 }
 
+std::wstring argument_value(const wchar_t* name) {
+    int count = 0;
+    auto** arguments = CommandLineToArgvW(GetCommandLineW(), &count);
+    if (!arguments) {
+        return {};
+    }
+    std::wstring value;
+    for (int i = 1; i + 1 < count; ++i) {
+        if (_wcsicmp(arguments[i], name) == 0) {
+            value = arguments[i + 1];
+            break;
+        }
+    }
+    LocalFree(arguments);
+    return value;
+}
+
 }  // namespace
 
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
@@ -54,6 +71,10 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
     auto driver_path = directory / L"LtqDrv.sys";
     if (!std::filesystem::exists(driver_path)) {
         driver_path = directory / L"driver" / L"LtqDrv.sys";
+    }
+    const std::wstring selected_driver = argument_value(L"--driver");
+    if (!selected_driver.empty()) {
+        driver_path = selected_driver;
     }
 
     bf6io::driver::LtqDriver driver;
