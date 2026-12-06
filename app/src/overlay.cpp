@@ -474,7 +474,9 @@ void Overlay::draw_menu() {
     ImGui::SameLine();
     if (ImGui::Button("Uninject")) {
         std::wstring error;
-        if (injector_ && injector_->uninstall(error)) {
+        if (!state_.data->attached()) {
+            state_.status = L"未附加，无法恢复 Hook";
+        } else if (injector_ && injector_->uninstall(error)) {
             state_.status = L"Hook 已恢复";
             state_.data->set_injected(false);
         } else {
@@ -484,7 +486,9 @@ void Overlay::draw_menu() {
     ImGui::SameLine();
     if (ImGui::Button("Verify")) {
         std::wstring error;
-        if (injector_ && injector_->verify(error)) {
+        if (!state_.data->attached()) {
+            state_.status = L"未附加，无法校验 Hook";
+        } else if (injector_ && injector_->verify(error)) {
             state_.status = L"Hook 校验通过";
         } else {
             state_.status = error;
@@ -851,12 +855,10 @@ int Overlay::run() {
 }
 
 void Overlay::shutdown() {
-    if (injector_ && injector_->installed()) {
+    if (injector_ && injector_->installed() && state_.data && state_.data->attached()) {
         std::wstring error;
         injector_->uninstall(error);
-        if (state_.data) {
-            state_.data->set_injected(false);
-        }
+        state_.data->set_injected(false);
     }
     destroy_graphics();
     if (hwnd_) {
