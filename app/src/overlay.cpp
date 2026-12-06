@@ -81,6 +81,17 @@ bool key_down(int vk) {
     return (GetAsyncKeyState(vk) & 0x8000) != 0;
 }
 
+Vec3 scene_camera(const Snapshot& snapshot) {
+    if (snapshot.actors.empty()) {
+        return {};
+    }
+    Vec3 sum{};
+    for (const Actor& actor : snapshot.actors) {
+        sum = sum + actor.position;
+    }
+    return sum * (1.0f / static_cast<float>(snapshot.actors.size()));
+}
+
 int aim_vk(int setting) {
     switch (setting) {
         case 1: return VK_LBUTTON;
@@ -537,7 +548,7 @@ void Overlay::draw_menu() {
     ImGui::SameLine();
     if (ImGui::Button("F2 取目标")) {
         const ImGuiIO& io = ImGui::GetIO();
-        const auto target = current_target(snapshot, {io.DisplaySize.x * 0.5f, io.DisplaySize.y * 0.5f}, {});
+        const auto target = current_target(snapshot, {io.DisplaySize.x * 0.5f, io.DisplaySize.y * 0.5f}, scene_camera(snapshot));
         if (target) {
             state_.team_filter.on_f2(snapshot.actors[target->index]);
             sync_team();
@@ -553,7 +564,7 @@ void Overlay::draw_menu() {
     ImGui::SameLine();
     if (ImGui::Button("F4 近距离")) {
         const ImGuiIO& io = ImGui::GetIO();
-        const auto target = current_target(snapshot, {io.DisplaySize.x * 0.5f, io.DisplaySize.y * 0.5f}, {});
+        const auto target = current_target(snapshot, {io.DisplaySize.x * 0.5f, io.DisplaySize.y * 0.5f}, scene_camera(snapshot));
         if (target) {
             state_.team_filter.on_f4(snapshot.actors[target->index],
                                      static_cast<int>(distance_to(snapshot.actors[target->index], {})));
@@ -595,7 +606,7 @@ void Overlay::draw_esp() {
 
     const Settings& s = state_.settings.core;
     const ImVec2 center{viewport.width * 0.5f, viewport.height * 0.5f};
-    const Vec3 camera{};
+    const Vec3 camera = scene_camera(snapshot);
     ImDrawList* draw = ImGui::GetBackgroundDrawList();
 
     for (const Actor& actor : snapshot.actors) {
@@ -688,7 +699,7 @@ void Overlay::run_aim() {
     }
 
     const Vec2 crosshair{viewport.width * 0.5f, viewport.height * 0.5f};
-    const Vec3 camera{};
+    const Vec3 camera = scene_camera(snapshot);
     const auto target = current_target(snapshot, crosshair, camera);
     if (!target) {
         return;
@@ -750,7 +761,7 @@ void Overlay::handle_hotkeys() {
     const Snapshot snapshot = state_.data->snapshot();
     const ImGuiIO& io = ImGui::GetIO();
     const Vec2 crosshair{io.DisplaySize.x * 0.5f, io.DisplaySize.y * 0.5f};
-    const Vec3 camera{};
+    const Vec3 camera = scene_camera(snapshot);
     const auto target = current_target(snapshot, crosshair, camera);
 
     const bool f1 = key_down(VK_F1);
