@@ -10,14 +10,14 @@
 - 阵营过滤 F1/F2/F3/F4；
 - LtqDrv IOCTL 常量与请求布局（仅头文件，未实现设备打开）。
 
-不含：D3D11/ImGui overlay、驱动加载、游戏注入、卡密网络验证。这些属于后续层，见 `docs/BF6-IO-RECONSTRUCTION.md`。
+本目录只包含纯逻辑；D3D11/ImGui overlay、驱动加载和游戏注入在仓库根目录的 `app/`、`driver/`、`inject/`，总览见根目录 `README.md`。
 
 ## 构建
 
 ```powershell
-cmake -S reconstruction\bf6io-core -B build\bf6io-core -G "Visual Studio 18 2026" -A x64
-cmake --build build\bf6io-core --config Release
-.\build\bf6io-core\Release\bf6io_tests.exe
+cmake -S C:\dev\bf6io-rebuild -B C:\dev\bf6io-rebuild\build -G "Visual Studio 18 2026" -A x64
+cmake --build C:\dev\bf6io-rebuild\build --config Release
+C:\dev\bf6io-rebuild\build\core\Release\bf6io_tests.exe
 ```
 
 ## 测试覆盖
