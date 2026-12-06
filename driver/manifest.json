@@ -1,0 +1,252 @@
+[
+  {
+    "file": "LtqDrv_00_cc32c37d5417.sys",
+    "sha256": "cc32c37d54175a8b7742d93e4676f786206264cb7a8f4d512c2f01394dfa97a5",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Xi'an Xinli Software Technology Co.\\,Ltd.,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Xi'an Xinli Software Technology Co.\\,Ltd.,L=Xi'an,ST=Shaanxi,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_01_4caa8cbf18f5.sys",
+    "sha256": "4caa8cbf18f5541e2dfd76c610972548cd46789aff618692ecf03ddbe20137b6",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=thawte SHA256 Code Signing CA,O=thawte\\, Inc.,C=US",
+      "CN=宁海县三门湾现代农业开发建设投资有限公司,O=宁海县三门湾现代农业开发建设投资有限公司,L=宁波市,ST=浙江省,C=CN",
+      "CN=thawte Primary Root CA,OU=(c) 2006 thawte\\, Inc. - For authorized use only,OU=Certification Services Division,O=thawte\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_02_e02424cb5fc1.sys",
+    "sha256": "e02424cb5fc18781f25970901f7500aa7c5ba48673309403c7e04fa552f9abeb",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Xi'an Xinli Software Technology Co.\\,Ltd.,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Xi'an Xinli Software Technology Co.\\,Ltd.,L=Xi'an,ST=Shaanxi,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_03_df255a91fdbe.sys",
+    "sha256": "df255a91fdbef9a420442a7a45c7d60ff1a4a750a80ac96f28e748cc0d2f8125",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=Shenzhen Ushida electronic limited company,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Shenzhen Ushida electronic limited company,L=shenzhen,ST=Guangdong,C=CN",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_04_6a05ca788ed6.sys",
+    "sha256": "6a05ca788ed6e4a343ade638fd9b0a50aa6a210900eada3f20b1a3d4a6038ef2",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=拇指世界（北京）网络科技有限公司,O=拇指世界（北京）网络科技有限公司,L=北京市,ST=北京市,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_05_6f9e3352b574.sys",
+    "sha256": "6f9e3352b574d064f3957ccbef17120b793342df4592ea822cf4f1d5559e3203",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Chengdu Qiqiao Software Co.\\, Ltd,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Chengdu Qiqiao Software Co.\\, Ltd,L=Chengdu,ST=Sichuan,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_06_847cd9f36042.sys",
+    "sha256": "847cd9f36042d1131135e3de7832246817484880c92b4f7adc59394206c39de1",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=Nanjing Zhixiao Information Technology Co.\\,Ltd,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Nanjing Zhixiao Information Technology Co.\\,Ltd,L=Nanjing,ST=Jiangsu,C=CN",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_07_90b81a187020.sys",
+    "sha256": "90b81a187020cad7e152a63a9869525a79be3f54be973af4c5d3234e6a0da3c8",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=Shanghai Shuteng Software Technology Co.\\, Ltd.,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Shanghai Shuteng Software Technology Co.\\, Ltd.,L=Shanghai,ST=Shanghai,C=CN",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_08_d6911b2d4020.sys",
+    "sha256": "d6911b2d4020a1536e5baad946251d88fae156c477cb2f39ee23227654cc95bc",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Shanxi Shiheng Rail Technology Co.\\, Ltd,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Shanxi Shiheng Rail Technology Co.\\, Ltd,L=Taiyuan,ST=Shanxi,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_09_3e8dbbb6ddea.sys",
+    "sha256": "3e8dbbb6ddea1a38aa192704fae24666ece1af2e7dcf7d5c2012581763e9db5f",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Take-Two Interactive Software\\, Inc.,OU=Digital ID Class 3 - Microsoft Software Validation v2,OU=Rockstar Games,O=Take-Two Interactive Software\\, Inc.,L=New York,ST=New York,C=US",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_10_0533decf7f5c.sys",
+    "sha256": "0533decf7f5c12c945a396d40667be1d8c06594ad71efd0d61eba4ca98fe9ff1",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Beijing Changlang Technology Co.\\, Ltd,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Beijing Changlang Technology Co.\\, Ltd,L=Beijing,ST=Beijing,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_11_d7135d5ffb7d.sys",
+    "sha256": "d7135d5ffb7d4ca55750be74fa9a8e7d62fb54e206b0e3d61a7f118ce0c029e7",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Beijing JoinHope Image Technology Ltd.,O=Beijing JoinHope Image Technology Ltd.,L=Beijing,ST=Beijing,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_12_7d5e677ed34e.sys",
+    "sha256": "7d5e677ed34e3db9f2cb0dccfeeacc3fc3c0e1353e0b3f9419eec1b6562ad467",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=thawte SHA256 Code Signing CA,O=thawte\\, Inc.,C=US",
+      "CN=上海渤窿投资管理有限公司,O=上海渤窿投资管理有限公司,L=shanghai,ST=shanghai,C=CN",
+      "CN=thawte Primary Root CA,OU=(c) 2006 thawte\\, Inc. - For authorized use only,OU=Certification Services Division,O=thawte\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_13_e2494a31cf6c.sys",
+    "sha256": "e2494a31cf6c57520d71a876a89379f4852abf9b761e9b9c2dab7b04934e8ca0",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Binzhoushi Yongyu Feed Co.\\,LTd.,O=Binzhoushi Yongyu Feed Co.\\,LTd.,L=Binzhou,ST=Shandong,C=CN",
+      "CN=Thawte Code Signing CA - G2,O=Thawte\\, Inc.,C=US",
+      "CN=thawte Primary Root CA,OU=(c) 2006 thawte\\, Inc. - For authorized use only,OU=Certification Services Division,O=thawte\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_14_c1bfba6bed47.sys",
+    "sha256": "c1bfba6bed477cddbad689d85afd9cfea41b29a4d17891ac81484e803dba2aab",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=BEIJING XINDA HUANYU NETWORK SECURITY TECHNOLOGY CO.\\,LTD,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=BEIJING XINDA HUANYU NETWORK SECURITY TECHNOLOGY CO.\\,LTD,L=\\ Beijing,ST=Beijing,C=CN",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_15_42af393f2457.sys",
+    "sha256": "42af393f245766bb3fb2a23d08bfed21bc7f405b0d2957d7991468d3b3a023e6",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=GigaDevice Semiconductor (Beijing) Inc.,O=GigaDevice Semiconductor (Beijing) Inc.,L=Beijing,ST=Beijing,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_16_fe6293e82b4c.sys",
+    "sha256": "fe6293e82b4cda7214f609ba95dbe1b368f94a922c5289af54c4c4a129e1bada",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=GigaDevice Semiconductor (Beijing) Inc.,O=GigaDevice Semiconductor (Beijing) Inc.,L=Beijing,ST=Beijing,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_17_0bbc31a3e297.sys",
+    "sha256": "0bbc31a3e297ef04f3bcf8cf8a9471461d05c305a0d79a423973ee25dcb990df",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Guangzhou Kingteller Technology Co.\\,Ltd.,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Guangzhou Kingteller Technology Co.\\,Ltd.,L=Guangzhou,ST=Guangdong,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_18_ec5f85804396.sys",
+    "sha256": "ec5f858043968ee1e153595e4a16f8951d530ff09cda11718a94ea94a878bcb8",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Guangzhou Kingteller Technology Co.\\,Ltd.,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Guangzhou Kingteller Technology Co.\\,Ltd.,L=Guangzhou,ST=Guangdong,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_19_08abd355f55c.sys",
+    "sha256": "08abd355f55cdc36125deab367d69c4ed1d23dcd5d39be5e14d1c198a7d57cdb",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Changhua Xie,OU=Individual Developer,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=No Organization Affiliation,L=Guangzhou,ST=Guangdong,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_20_d3e94800f9da.sys",
+    "sha256": "d3e94800f9da2c25821e6e6f11f5dbb0dc7de8af15c1cb7e90b6f3f2ce4d3a54",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=上海易考达信息咨询有限公司,O=上海易考达信息咨询有限公司,L=上海,ST=上海,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_21_2fd55346ae2e.sys",
+    "sha256": "2fd55346ae2e85cc6e4fc2203ea3d60c1175ea5f1125fd66aa5ba7d6a92dc2db",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=上海易考达信息咨询有限公司,O=上海易考达信息咨询有限公司,L=上海,ST=上海,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_22_6c7f1846cea6.sys",
+    "sha256": "6c7f1846cea6d8b683b01adb08cd8409e4255c7ab47e05c76e91c3221cbd6608",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=上海明盛网络科技有限公司,O=上海明盛网络科技有限公司,L=Shanghai,ST=Shanghai,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_23_e43dce322e2e.sys",
+    "sha256": "e43dce322e2ee5627e37f66ac23b783b50857cdc2332850f1d4570fd497e7ccb",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=GigaDevice Semiconductor (Beijing) Inc.,O=GigaDevice Semiconductor (Beijing) Inc.,L=Beijing,ST=Beijing,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  },
+  {
+    "file": "LtqDrv_24_7136a0f34993.sys",
+    "sha256": "7136a0f349938edbe875276f66be415c8963cc7ed879fecd5f344d3ff5309821",
+    "text_sha256": "4b3d15916d43b733cfe5770c1bcc9ae8678a1fbacf0de477ecb316d8f4ca24c2",
+    "cert_subjects": [
+      "CN=Guangzhou Kingteller Technology Co.\\,Ltd.,OU=Digital ID Class 3 - Microsoft Software Validation v2,O=Guangzhou Kingteller Technology Co.\\,Ltd.,L=Guangzhou,ST=Guangdong,C=CN",
+      "CN=VeriSign Class 3 Public Primary Certification Authority - G5,OU=(c) 2006 VeriSign\\, Inc. - For authorized use only,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US",
+      "CN=VeriSign Class 3 Code Signing 2010 CA,OU=Terms of use at https://www.verisign.com/rpa (c)10,OU=VeriSign Trust Network,O=VeriSign\\, Inc.,C=US"
+    ]
+  }
+]
