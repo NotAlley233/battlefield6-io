@@ -1,9 +1,13 @@
+#define NOMINMAX
 #include "bf6io/driver/ltq_driver.hpp"
 
 #include <tlhelp32.h>
 
 #include <algorithm>
+#include <array>
 #include <cstring>
+#include <iomanip>
+#include <sstream>
 #include <vector>
 
 #include "bf6io/ltq_ioctl.hpp"
@@ -27,6 +31,19 @@ std::wstring format_error(DWORD code) {
 }
 
 constexpr std::size_t kMaxTransfer = 0x100000;
+
+std::wstring hex_preview(const std::vector<std::uint8_t>& data, std::size_t count) {
+    std::wstringstream stream;
+    stream << std::hex << std::setfill(L'0');
+    const std::size_t limit = std::min(count, data.size());
+    for (std::size_t i = 0; i < limit; ++i) {
+        if (i != 0) {
+            stream << L' ';
+        }
+        stream << std::setw(2) << static_cast<unsigned>(data[i]);
+    }
+    return stream.str();
+}
 
 }  // namespace
 
@@ -176,7 +193,7 @@ void LtqDriver::unload_service() {
 
 bool LtqDriver::ensure_loaded(const std::filesystem::path& sys_path, std::wstring& error) {
     if (open_device(error)) {
-        return true;
+        return initialize(error);
     }
 
     if (!load_service(sys_path, error)) {
@@ -185,6 +202,27 @@ bool LtqDriver::ensure_loaded(const std::filesystem::path& sys_path, std::wstrin
 
     if (!open_device(error)) {
         unload_service();
+        return false;
+    }
+    if (!initialize(error)) {
+        close();
+        unload_service();
+        return false;
+    }
+    return true;
+}
+
+bool LtqDriver::initialize(std::wstring& error) {
+    if (!device_) {
+        error = L"驱动未打开";
+        return false;
+    }
+
+    std::array<std::uint8_t, 0x38> request{};
+    DWORD bytes = 0;
+    if (!DeviceIoControl(device_, ltq::kIoctlInit, request.data(), static_cast<DWORD>(request.size()), nullptr, 0,
+                         &bytes, nullptr)) {
+        error = L"DeviceIoControl(init) 失败: " + format_error(GetLastError());
         return false;
     }
     return true;
@@ -212,6 +250,7 @@ bool LtqDriver::read(DWORD pid, std::uint64_t address, void* buffer, std::size_t
         error = L"DeviceIoControl(read) 失败: " + format_error(GetLastError());
         return false;
     }
+    last_transfer_bytes_ = bytes;
     return true;
 }
 
@@ -252,7 +291,16 @@ bool LtqDriver::self_test(std::wstring& error) {
         return false;
     }
     if (readback != source) {
-        error = L"驱动读回内容不匹配";
+        std::size_t offset = static_cast<std::size_t>(-1);
+        for (std::size_t i = 0; i + 8 <= readback.size(); ++i) {
+            if (std::memcmp(readback.data() + i, source.data(), 8) == 0) {
+                offset = i;
+                break;
+            }
+        }
+        error = L"驱动读回内容不匹配 (bytes=" + std::to_wstring(last_transfer_bytes_) + L", source_offset=" +
+                (offset == static_cast<std::size_t>(-1) ? L"not-found" : std::to_wstring(offset)) + L")\n" +
+                L"source:   " + hex_preview(source, 128) + L"\n" + L"readback: " + hex_preview(readback, 128);
         return false;
     }
 

@@ -5,6 +5,7 @@
 #include <shellapi.h>
 
 #include <filesystem>
+#include <fstream>
 #include <string>
 
 #include "bf6io/app/app_state.hpp"
@@ -57,6 +58,24 @@ std::wstring argument_value(const wchar_t* name) {
     return value;
 }
 
+std::string utf8(const std::wstring& text) {
+    if (text.empty()) {
+        return {};
+    }
+    const int size = WideCharToMultiByte(CP_UTF8, 0, text.data(), static_cast<int>(text.size()), nullptr, 0, nullptr,
+                                         nullptr);
+    std::string result(static_cast<std::size_t>(size), '\0');
+    WideCharToMultiByte(CP_UTF8, 0, text.data(), static_cast<int>(text.size()), result.data(), size, nullptr, nullptr);
+    return result;
+}
+
+void write_log(const std::filesystem::path& path, const std::wstring& text) {
+    std::ofstream out(path, std::ios::trunc | std::ios::binary);
+    if (out) {
+        out << utf8(text);
+    }
+}
+
 }  // namespace
 
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
@@ -77,15 +96,33 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
         driver_path = selected_driver;
     }
 
+    const std::wstring self_test_log_arg = argument_value(L"--self-test-log");
+    std::filesystem::path self_test_log;
+    if (!self_test_log_arg.empty()) {
+        self_test_log = self_test_log_arg;
+        if (self_test_log.is_relative()) {
+            self_test_log = directory / self_test_log;
+        }
+    }
+    const bool self_test = has_argument(L"--self-test") || !self_test_log.empty();
+
     bf6io::driver::LtqDriver driver;
     std::wstring error;
     if (!driver.ensure_loaded(driver_path, error)) {
+        if (!self_test_log.empty()) {
+            write_log(self_test_log, L"FAIL\n" + error + L"\n");
+            return 1;
+        }
         MessageBoxW(nullptr, error.c_str(), L"BF6-IO Rebuild - 驱动加载失败", MB_ICONERROR | MB_OK);
         return 1;
     }
 
-    if (has_argument(L"--self-test")) {
+    if (self_test) {
         const bool ok = driver.self_test(error);
+        if (!self_test_log.empty()) {
+            write_log(self_test_log, ok ? L"OK\n" : (L"FAIL\n" + error + L"\n"));
+            return ok ? 0 : 1;
+        }
         MessageBoxW(nullptr, ok ? L"驱动读写自测通过" : error.c_str(), L"BF6-IO Rebuild - Self Test",
                     (ok ? MB_ICONINFORMATION : MB_ICONERROR) | MB_OK);
         return ok ? 0 : 1;
