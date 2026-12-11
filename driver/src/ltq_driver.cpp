@@ -192,8 +192,12 @@ void LtqDriver::unload_service() {
 }
 
 bool LtqDriver::ensure_loaded(const std::filesystem::path& sys_path, std::wstring& error) {
+    // 0x2244C0 init 请求布局尚未确认。样本发送 0x38 字节零缓冲区，但驱动
+    // 的 init 处理函数会把 +0x00/+0x08/+0x10/+0x20 当作 C 字符串指针解引用；
+    // 全零请求会在内核里产生空指针读，测试机已出现 0x3B。
+    // 默认不发送 init；只在隔离 VM 中用填好字符串指针的请求验证后再启用。
     if (open_device(error)) {
-        return initialize(error);
+        return true;
     }
 
     if (!load_service(sys_path, error)) {
@@ -201,11 +205,6 @@ bool LtqDriver::ensure_loaded(const std::filesystem::path& sys_path, std::wstrin
     }
 
     if (!open_device(error)) {
-        unload_service();
-        return false;
-    }
-    if (!initialize(error)) {
-        close();
         unload_service();
         return false;
     }
